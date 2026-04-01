@@ -1,0 +1,30 @@
+.container-fixo {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+.card1, .card2, .card3 {
+    width: 30%;           
+    overflow: hidden;     
+    border-radius: 10px;
+    background-color: #d0fff6;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+.card1 img, .card2 img, .card3 img {
+    width: 100%;
+    display: block;       
+    object-fit: cover;
+}
+.legenda {
+    padding: 15px;
+    font-size: 0.95em;
+    color: #333;
+    text-align: center;
+    line-height: 1.4;
+}
